@@ -1,0 +1,7 @@
+{
+  "name": "CBB Ops",
+  "description": "A comprehensive, custom operations management application for Coastal Bend Builders, designed to streamline project management, user roles, financial tracking with DocuSign integration, and leverage AI for data analysis.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
